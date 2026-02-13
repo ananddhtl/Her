@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Question for You 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hearts-bg"></div>
+    <div class="sparkles"></div>
+
+    <div class="container">
+        <div class="love-letter">
+            <p class="to-my">To my dearest...</p>
+            <h1>Will you be my Valentine? 💕</h1>
+            <p class="subtitle">You make every day brighter ✨</p>
+        </div>
+
+        <div class="gif-container">
+            <div class="gif-frame">
+                <img id="cat-gif" src="https://media.tenor.com/EBV7OT7ACfwAAAAj/u-u-qua-qua-u-quaa.gif" alt="cute character">
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="yes-btn" onclick="handleYesClick()">
+                <span class="btn-text">Yes! 💖</span>
+            </button>
+            <button id="no-btn" onclick="handleNoClick()">
+                <span class="btn-text">No</span>
+            </button>
+        </div>
+        
+        <div id="tease-toast"></div>
+        
+        <div class="hint-text">
+            <p>Choose wisely... 😊</p>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop autoplay muted>
+        <source src="music/beabadoobee - Glue Song (Lyrics).mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-toggle" onclick="toggleMusic()" title="Toggle music">🔊</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
